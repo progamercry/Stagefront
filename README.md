@@ -1,2 +1,15 @@
-# Stagefront
-A Web3 community platform where crypto projects host  creative campaigns and events, and community members  compete by submitting artwork, memes, and content to  earn whitelist spots, tokens, and rewards. Creators  launch contests via a studio dashboard. Grinders submit  and vote. Winners are picked on-chain. Built on Solana.
+# Stagefront (Working Title)
+
+Creative community campaigns on Solana.
+Projects host events. Community competes. Winners earn on-chain rewards.
+
+Built for Colosseum Frontier Hackathon — April 2026
+
+## Stack
+- Next.js + Tailwind CSS
+- C# ASP.NET Core API
+- Supabase (PostgreSQL)
+- Solana Wallet Adapter
+
+## Status
+🔨 Active development — Colosseum Frontier Hackathon
